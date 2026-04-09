@@ -1,36 +1,36 @@
-🎮 Getting Started – Web3 Fighter
-What is Web3 Fighter?
+🎮 Getting Started – Web3 Fighter<br />
+What is Web3 Fighter?<br />
 
 Web3 Fighter is a 3D fighting game inspired by classics like Tekken and Street Fighter, built using Three.js.
 
 Players control unique fighters in fast-paced battles, using combos, timing, and strategy to defeat opponents.
 
-🚀 Quick Start (Play the Game)
+🚀 Quick Start (Play the Game)<br />
 
-Open the Game
+Open the Game<br />
 
-Visit: [your game link]
+Visit: [your game link]<br />
 
-Load Your Fighter
+Load Your Fighter<br />
 
-Choose or spawn your character
+Choose or spawn your character<br />
 
-Learn the Controls
+Learn the Controls<br />
 
-Move: WASD or Arrow Keys
+Move: WASD or Arrow Keys<br />
 
-Attack: J / K / L (edit this to match your controls)
+Attack: J / K / L (edit this to match your controls)<br />
 
-Block: Shift
+Block: Shift<br />
 
-Start Fighting
+Start Fighting<br />
 
-Enter a match or practice mode
+Enter a match or practice mode<br />
 
-🧰 Requirements
+🧰 Requirements<br />
 
-Modern browser (Chrome recommended)
+Modern browser (Chrome recommended)<br />
 
-Keyboard (controller support if you add it later)
+Keyboard (controller support if you add it later)<br />
 
 Stable internet connection
