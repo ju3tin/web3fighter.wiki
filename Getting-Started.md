@@ -32,5 +32,5 @@ Enter a match or practice mode<br />
 Modern browser (Chrome recommended)<br />
 
 Keyboard (controller support if you add it later)<br />
-
+ 
 Stable internet connection
