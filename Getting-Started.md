@@ -1,9 +1,3 @@
----
-title: Getting Started
-category: Guides
-tags: [beginner, setup]
-order: 1
----
 🎮 Getting Started – Web3 Fighter<br />
 What is Web3 Fighter?<br />
 
