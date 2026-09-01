@@ -4,4 +4,8 @@ category: getting-started
 order: 1
 ---
 
-Your content here...
+# How to Play
+
+Welcome to Web3Fighter!
+
+Use WASD to move and J/K/L to attack.
